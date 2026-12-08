@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Chain-of-thought export">
+  <rect x="5" y="5.5" width="16" height="24" rx="3.2" fill="none" stroke="#607a93" stroke-width="1.9"/>
+  <path d="M9.2 12.6h7.6M9.2 17h5.2" stroke="#90a4b8" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M26.6 11.4v13.2" stroke="#3f7fa6" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M22.6 20.8l4 4 4-4" stroke="#3f7fa6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

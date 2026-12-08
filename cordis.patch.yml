@@ -1,0 +1,7 @@
+# Host row of the chain-of-thought Markdown export bundle. The browser half
+# ships in the same package and mounts from the `dsh.client` manifest section.
+# Optional plain config (no schema): includeToolResults, includeInjectedContext,
+# maxToolResultChars.
+- insert:
+    - id: cot-markdown-export
+      name: '@local/cot-markdown-export'

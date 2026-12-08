@@ -1,0 +1,53 @@
+{
+  "name": "@local/cot-markdown-export",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DSH plugin: export a Session's full conversation, including the agent's chain of thought, as a downloadable Markdown file",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "chain-of-thought",
+    "markdown",
+    "export"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Junt184/dsh-cot-markdown-export.git"
+  },
+  "homepage": "https://github.com/Junt184/dsh-cot-markdown-export",
+  "bugs": {
+    "url": "https://github.com/Junt184/dsh-cot-markdown-export/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "icon.svg",
+    "examples"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-context-menu"
+      ]
+    }
+  }
+}

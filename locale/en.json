@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chain-of-thought export",
+    "description": "Right-click a Session in the sidebar and choose \"Export chain of thought\" to download that Session as a Markdown transcript that keeps the agent's reasoning: every human message, every reasoning block, every assistant reply, and every tool call in chronological order, with long tool results folded and truncated. The file is rendered on the Host from the committed Session log, so no model request is made and nothing leaves the machine."
+  }
+}
